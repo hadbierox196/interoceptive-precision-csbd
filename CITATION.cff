@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata below."
+type: software
+title: "interoceptive-precision-csbd"
+abstract: >
+  A hierarchical Active Inference model of interoceptive precision collapse
+  in compulsive behaviour. Implements a two-level generative model in which
+  a higher-level calibration belief modulates a free interoceptive precision
+  parameter at the lower level. Includes synthetic data generation,
+  variational Laplace model inversion, Bayesian Model Selection, and
+  in-silico intervention simulation.
+authors:
+  - family-names: "[YOUR SURNAME]"
+    given-names: "[YOUR GIVEN NAME]"
+    email: "you@example.com"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "0.1.0"
+date-released: "2026-01-01"
+license: MIT
+repository-code: "https://github.com/YOUR_USERNAME/interoceptive-precision-csbd"
+keywords:
+  - active inference
+  - computational psychiatry
+  - interoception
+  - predictive coding
+  - compulsive behaviour
+  - free energy principle
+  - hierarchical models
+references:
+  - type: article
+    title: "The free-energy principle: a unified brain theory?"
+    authors:
+      - family-names: Friston
+        given-names: Karl
+    journal: "Nature Reviews Neuroscience"
+    volume: 11
+    issue: 2
+    pages: "127-138"
+    year: 2010
+    doi: "10.1038/nrn2787"
+  - type: article
+    title: "Active interoceptive inference and the emotional brain"
+    authors:
+      - family-names: Seth
+        given-names: "Anil K."
+      - family-names: Friston
+        given-names: "Karl J."
+    journal: "Philosophical Transactions of the Royal Society B"
+    volume: 371
+    issue: 1708
+    year: 2016
+    doi: "10.1098/rstb.2016.0007"
+  - type: article
+    title: "A hierarchy of time-scales and the brain"
+    authors:
+      - family-names: Kiebel
+        given-names: "Stefan J."
+      - family-names: Daunizeau
+        given-names: Jean
+      - family-names: Friston
+        given-names: "Karl J."
+    journal: "PLoS Computational Biology"
+    volume: 4
+    issue: 11
+    year: 2008
+    doi: "10.1371/journal.pcbi.1000209"
